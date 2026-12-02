@@ -1,0 +1,12 @@
+flowchart TD
+    START([START]) --> P[Prepare input evidence]
+    P --> F[Extract facts]
+    F --> H[Update hypotheses]
+    H --> G[IdentifyGapNode: identify, reassess, rank, and select]
+    G --> D{Eligible gap and budget available?}
+
+    D -->|Yes| A[Address selected gap: find evidence and record outcome]
+    A --> F
+
+    D -->|No| Z[Finalize root cause and limitations]
+    Z --> END([END])

@@ -1,0 +1,156 @@
+{
+  "organization": "example-org",
+  "project": "ShopDemo",
+  "repository": {
+    "name": "ShopDemo.Tests",
+    "id": "c014b248-6a41-563f-91d6-97021e6a3c16",
+    "default_branch": "main",
+    "commit": "9dd8b77d01b9531095628763e5623f5d27254cab"
+  },
+  "work_items": [
+    {
+      "id": 1001,
+      "rev": 4,
+      "fields": {
+        "System.Id": 1001,
+        "System.Title": "Redesign login page: replace 'Sign in' button with 'Continue'",
+        "System.WorkItemType": "User Story",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.1",
+        "System.State": "Closed",
+        "System.Description": "<div>As part of the new login experience, the primary button on the login page is renamed from <b>Sign in</b> to <b>Continue</b>. The element id changes from <code>btn-sign-in</code> to <code>btn-continue</code>. UI automation selectors that use the old id must be updated.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "<ul><li>Button text is 'Continue'.</li><li>Button id is 'btn-continue'.</li></ul>",
+        "System.Tags": "login; ui; breaking-selector",
+        "System.ChangedDate": "2026-01-02T14:20:00Z"
+      }
+    },
+    {
+      "id": 1002,
+      "rev": 3,
+      "fields": {
+        "System.Id": 1002,
+        "System.Title": "Checkout total adds shipping fee twice when quantity > 1",
+        "System.WorkItemType": "Bug",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.1",
+        "System.State": "Active",
+        "System.Description": "<div>Steps: add 2 units of any product and open checkout. Expected: shipping $10.00 is charged once per order. Actual: one shipping line is added per unit, e.g. 2 x $24.95 + 2 x $10.00 = $69.90 instead of $59.90. Introduced by the 2.4.1 order-pricing refactor.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "checkout; pricing; regression",
+        "System.ChangedDate": "2026-01-04T10:05:00Z"
+      }
+    },
+    {
+      "id": 1003,
+      "rev": 5,
+      "fields": {
+        "System.Id": 1003,
+        "System.Title": "Migrate test environment cart-service to cart-svc-02",
+        "System.WorkItemType": "Task",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.1",
+        "System.State": "Active",
+        "System.Description": "<div>Move the test environment cart-service to the new host <code>cart-svc-02.shop-demo.test</code>. Cutover window: <b>2026-01-05 08:30-10:00 UTC</b>. The cart API will refuse connections during the cutover. Test runs scheduled in this window may fail.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "environment; infrastructure",
+        "System.ChangedDate": "2026-01-05T08:25:00Z"
+      }
+    },
+    {
+      "id": 1004,
+      "rev": 2,
+      "fields": {
+        "System.Id": 1004,
+        "System.Title": "Add price-range filter to product search",
+        "System.WorkItemType": "User Story",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.1",
+        "System.State": "Closed",
+        "System.Description": "<div>Users can filter search results by minimum and maximum price.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "search",
+        "System.ChangedDate": "2025-12-18T09:00:00Z"
+      }
+    },
+    {
+      "id": 1005,
+      "rev": 2,
+      "fields": {
+        "System.Id": 1005,
+        "System.Title": "Dark mode: footer links have low contrast",
+        "System.WorkItemType": "Bug",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.0",
+        "System.State": "Resolved",
+        "System.Description": "<div>Footer links in dark mode fail WCAG AA contrast.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "ui; accessibility",
+        "System.ChangedDate": "2025-12-10T16:40:00Z"
+      }
+    },
+    {
+      "id": 1006,
+      "rev": 3,
+      "fields": {
+        "System.Id": 1006,
+        "System.Title": "Upgrade Ranorex to 11.0 on test agents",
+        "System.WorkItemType": "Task",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.1",
+        "System.State": "Closed",
+        "System.Description": "<div>All test agents were upgraded to Ranorex 11.0.0. No selector changes are expected.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "test-infrastructure",
+        "System.ChangedDate": "2025-12-20T11:15:00Z"
+      }
+    },
+    {
+      "id": 1007,
+      "rev": 1,
+      "fields": {
+        "System.Id": 1007,
+        "System.Title": "Search suggestions flicker on slow networks",
+        "System.WorkItemType": "Bug",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.4",
+        "Custom.TargetVersion": "2.4.1",
+        "System.State": "New",
+        "System.Description": "<div>The suggestion dropdown re-renders repeatedly when the network is throttled.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "search; ui",
+        "System.ChangedDate": "2026-01-03T13:30:00Z"
+      }
+    },
+    {
+      "id": 1008,
+      "rev": 6,
+      "fields": {
+        "System.Id": 1008,
+        "System.Title": "Checkout total rounding error for percentage discounts",
+        "System.WorkItemType": "Bug",
+        "System.TeamProject": "ShopDemo",
+        "System.AreaPath": "ShopDemo\\Web",
+        "System.IterationPath": "ShopDemo\\Release 2.3",
+        "Custom.TargetVersion": "2.3.0",
+        "System.State": "Closed",
+        "System.Description": "<div>Totals were off by $0.01 when a percentage discount applied. Fixed in 2.3.0.</div>",
+        "Microsoft.VSTS.Common.AcceptanceCriteria": "",
+        "System.Tags": "checkout; pricing",
+        "System.ChangedDate": "2025-10-02T08:10:00Z"
+      }
+    }
+  ]
+}

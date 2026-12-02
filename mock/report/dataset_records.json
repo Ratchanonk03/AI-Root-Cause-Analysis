@@ -1,0 +1,498 @@
+[
+  {
+    "inputs": {
+      "target_testcase": {
+        "type": "test-case",
+        "index": 1,
+        "run_id": "8265d7532da352fa",
+        "id": "f9343f7b-f2ef-5ff3-897c-5bbafc194b0e",
+        "name": "Login_Success",
+        "result": "FAILED",
+        "duration_ms": "13972",
+        "data": {
+          "Email": "demo.user@shop-demo.test"
+        },
+        "modules": [
+          {
+            "type": "module",
+            "index": 0,
+            "run_id": "5351f924a95758b3",
+            "id": "a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10",
+            "name": "OpenBrowser",
+            "result": "SUCCESS",
+            "duration_ms": "2140",
+            "data": {
+              "BaseUrl": "https://shop-demo.test"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "5351f924a95758b3",
+                "index": 0,
+                "time_in_module": "00:00.105",
+                "level": "INFO",
+                "category": "Application",
+                "message": "Opening browser 'chrome' at 'https://shop-demo.test'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "5351f924a95758b3",
+                "index": 1,
+                "time_in_module": "00:02.031",
+                "level": "SUCCESS",
+                "category": "Validation",
+                "message": "Page 'HomePage' loaded for Login_Success.",
+                "image": null,
+                "meta": {}
+              }
+            ]
+          },
+          {
+            "type": "module",
+            "index": 1,
+            "run_id": "69c306a379d55e67",
+            "id": "f1a2b3c4-0006-4e7f-9a1b-3c5d7e9f1a27",
+            "name": "EnterCredentials",
+            "result": "SUCCESS",
+            "duration_ms": "1420",
+            "data": {
+              "Email": "demo.user@shop-demo.test"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "69c306a379d55e67",
+                "index": 0,
+                "time_in_module": "00:00.180",
+                "level": "INFO",
+                "category": "Keyboard",
+                "message": "Typing 'demo.user@shop-demo.test' into 'LoginPage.TxtEmail'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "69c306a379d55e67",
+                "index": 1,
+                "time_in_module": "00:00.902",
+                "level": "INFO",
+                "category": "Keyboard",
+                "message": "Typing '********' into 'LoginPage.TxtPassword'.",
+                "image": null,
+                "meta": {}
+              }
+            ]
+          },
+          {
+            "type": "module",
+            "index": 2,
+            "run_id": "b114bb1830d35441",
+            "id": "c41d7a90-0003-4b2e-8f61-7a2d9e0b5c34",
+            "name": "ClickSignIn",
+            "result": "FAILED",
+            "duration_ms": "10412",
+            "data": {},
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "b114bb1830d35441",
+                "index": 0,
+                "time_in_module": "00:00.095",
+                "level": "INFO",
+                "category": "Mouse",
+                "message": "Clicking 'LoginPage.BtnSignIn'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "b114bb1830d35441",
+                "index": 1,
+                "time_in_module": "00:10.398",
+                "level": "FAILURE",
+                "category": "Element",
+                "message": "Failed to find item 'ShopDemoRepository.LoginPage.BtnSignIn' within the specified timeout of 10s. RanoreXPath: /dom[@domain='shop-demo.test' and @page='login']//button[#'btn-sign-in']",
+                "image": "images/err_login_button.png",
+                "meta": {
+                  "stacktrace": {
+                    "0": "at Ranorex.Core.Repository.RepoItemInfo.Find()",
+                    "1": "at ShopDemo.Tests.Modules.ClickSignIn.Ranorex.Core.Testing.ITestModule.Run() in Modules\\ClickSignIn.cs:line 20"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "expectations": {
+      "root_cause_type": "EVOLUTION",
+      "root_cause_description": "The login page was redesigned in 2.4.1 (work item 1001): the 'Sign in' button was renamed to 'Continue' and its id changed from 'btn-sign-in' to 'btn-continue'. The test repository item LoginPage.BtnSignIn still uses the old selector, so the test must be updated to the new UI.",
+      "evidence_list": [
+        {
+          "evidence_type": "log_message",
+          "evidence_description": "Failed to find item 'ShopDemoRepository.LoginPage.BtnSignIn' with RanoreXPath button[#'btn-sign-in']."
+        },
+        {
+          "evidence_type": "image_observation",
+          "evidence_description": "The screenshot shows a login form whose submit button is labelled 'Continue' (id btn-continue)."
+        },
+        {
+          "evidence_type": "file_content",
+          "evidence_description": "Repository/ShopDemoRepository.rxrep.xml defines BtnSignIn as .//button[#'btn-sign-in']."
+        },
+        {
+          "evidence_type": "other",
+          "evidence_description": "Work item 1001 (User Story, 2.4.1) documents the button rename and id change."
+        }
+      ]
+    },
+    "tags": {
+      "status": "AUDITED",
+      "difficulty": "MEDIUM",
+      "root_cause_type": "EVOLUTION",
+      "report_type": "RANOREX",
+      "report_run_id": "a35c40b6975353b0",
+      "report_name": "ShopDemo_Test_20260105_090000",
+      "test_case_id": "f9343f7b-f2ef-5ff3-897c-5bbafc194b0e",
+      "test_case_run_id": "8265d7532da352fa",
+      "test_case_name": "Login_Success",
+      "app_name": "ShopDemo",
+      "app_version": "2.4.1"
+    },
+    "source": {
+      "document": {
+        "doc_uri": "mock/report/ShopDemo_Test_20260105_090000/ShopDemo_Test_20260105_090000.rxlog.data"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "target_testcase": {
+        "type": "test-case",
+        "index": 2,
+        "run_id": "bf74186fb4cd5f2d",
+        "id": "3b05eb13-88c8-5f57-ae3e-cb5396f25dc2",
+        "name": "Checkout_Total",
+        "result": "FAILED",
+        "duration_ms": "5660",
+        "data": {
+          "Product": "Wireless Mouse",
+          "UnitPrice": "24.95",
+          "Qty": "2",
+          "Shipping": "10.00"
+        },
+        "modules": [
+          {
+            "type": "module",
+            "index": 0,
+            "run_id": "d837c5f276e851af",
+            "id": "a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10",
+            "name": "OpenBrowser",
+            "result": "SUCCESS",
+            "duration_ms": "2140",
+            "data": {
+              "BaseUrl": "https://shop-demo.test"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "d837c5f276e851af",
+                "index": 0,
+                "time_in_module": "00:00.105",
+                "level": "INFO",
+                "category": "Application",
+                "message": "Opening browser 'chrome' at 'https://shop-demo.test'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "d837c5f276e851af",
+                "index": 1,
+                "time_in_module": "00:02.031",
+                "level": "SUCCESS",
+                "category": "Validation",
+                "message": "Page 'HomePage' loaded for Checkout_Total.",
+                "image": null,
+                "meta": {}
+              }
+            ]
+          },
+          {
+            "type": "module",
+            "index": 1,
+            "run_id": "b8acc4ab682357b7",
+            "id": "0b1c2d3e-0007-4f8a-9b2c-4d6e8f0a2b38",
+            "name": "AddProductToOrder",
+            "result": "SUCCESS",
+            "duration_ms": "2310",
+            "data": {
+              "Product": "Wireless Mouse",
+              "Qty": "2"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "b8acc4ab682357b7",
+                "index": 0,
+                "time_in_module": "00:00.240",
+                "level": "INFO",
+                "category": "Mouse",
+                "message": "Selecting product 'Wireless Mouse' with quantity 2.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "b8acc4ab682357b7",
+                "index": 1,
+                "time_in_module": "00:02.115",
+                "level": "SUCCESS",
+                "category": "Validation",
+                "message": "Checkout page shows 2 x 'Wireless Mouse' at $24.95.",
+                "image": null,
+                "meta": {}
+              }
+            ]
+          },
+          {
+            "type": "module",
+            "index": 2,
+            "run_id": "fbb1a2bcdc095c40",
+            "id": "b7c2e0d4-0002-4c1e-9a55-3d9f0c1a7e21",
+            "name": "ValidateTotal",
+            "result": "FAILED",
+            "duration_ms": "1210",
+            "data": {
+              "UnitPrice": "24.95",
+              "Qty": "2",
+              "Shipping": "10.00"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "fbb1a2bcdc095c40",
+                "index": 0,
+                "time_in_module": "00:00.412",
+                "level": "INFO",
+                "category": "Validation",
+                "message": "Reading total from 'CheckoutPage.LblTotal'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "fbb1a2bcdc095c40",
+                "index": 1,
+                "time_in_module": "00:01.180",
+                "level": "FAILURE",
+                "category": "Validation",
+                "message": "Attribute 'InnerText' of element for item 'ShopDemoRepository.CheckoutPage.LblTotal' does not have the specified value (actual='$69.90', expected='$59.90').",
+                "image": "images/err_checkout_total.png",
+                "meta": {
+                  "stacktrace": {
+                    "0": "at Ranorex.Validate.AttributeEqual(RepoItemInfo itemInfo, String name, Object value)",
+                    "1": "at ShopDemo.Tests.Modules.ValidateTotal.Ranorex.Core.Testing.ITestModule.Run() in Modules\\ValidateTotal.cs:line 41"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "expectations": {
+      "root_cause_type": "APPLICATION_BUG",
+      "root_cause_description": "The application charges the $10.00 shipping fee once per item instead of once per order when quantity is greater than 1: 2 x $24.95 + 2 x $10.00 = $69.90 instead of $59.90. This matches open bug 1002 in 2.4.1; the test's expected value is correct.",
+      "evidence_list": [
+        {
+          "evidence_type": "log_message",
+          "evidence_description": "Validation failed: actual '$69.90', expected '$59.90' for CheckoutPage.LblTotal."
+        },
+        {
+          "evidence_type": "metadata",
+          "evidence_description": "Data row: UnitPrice 24.95, Qty 2, Shipping 10.00."
+        },
+        {
+          "evidence_type": "image_observation",
+          "evidence_description": "The checkout screenshot lists shipping $10.00 twice and an order total of $69.90."
+        },
+        {
+          "evidence_type": "code_snippet",
+          "evidence_description": "ValidateTotal.cs computes expected = unitPrice * qty + shipping (shipping once per order)."
+        },
+        {
+          "evidence_type": "other",
+          "evidence_description": "Work item 1002 (Bug, 2.4.1): checkout total adds shipping fee twice when quantity > 1."
+        }
+      ]
+    },
+    "tags": {
+      "status": "AUDITED",
+      "difficulty": "MEDIUM",
+      "root_cause_type": "APPLICATION_BUG",
+      "report_type": "RANOREX",
+      "report_run_id": "a35c40b6975353b0",
+      "report_name": "ShopDemo_Test_20260105_090000",
+      "test_case_id": "3b05eb13-88c8-5f57-ae3e-cb5396f25dc2",
+      "test_case_run_id": "bf74186fb4cd5f2d",
+      "test_case_name": "Checkout_Total",
+      "app_name": "ShopDemo",
+      "app_version": "2.4.1"
+    },
+    "source": {
+      "document": {
+        "doc_uri": "mock/report/ShopDemo_Test_20260105_090000/ShopDemo_Test_20260105_090000.rxlog.data"
+      }
+    }
+  },
+  {
+    "inputs": {
+      "target_testcase": {
+        "type": "test-case",
+        "index": 3,
+        "run_id": "3bc5489a4188543a",
+        "id": "9cec82b9-ec08-5c63-87b7-54fe8c2b14ce",
+        "name": "Add_To_Cart",
+        "result": "FAILED",
+        "duration_ms": "32595",
+        "data": {
+          "Product": "USB-C Hub"
+        },
+        "modules": [
+          {
+            "type": "module",
+            "index": 0,
+            "run_id": "0bffffbe6bf25cd7",
+            "id": "a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10",
+            "name": "OpenBrowser",
+            "result": "SUCCESS",
+            "duration_ms": "2140",
+            "data": {
+              "BaseUrl": "https://shop-demo.test"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "0bffffbe6bf25cd7",
+                "index": 0,
+                "time_in_module": "00:00.105",
+                "level": "INFO",
+                "category": "Application",
+                "message": "Opening browser 'chrome' at 'https://shop-demo.test'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "0bffffbe6bf25cd7",
+                "index": 1,
+                "time_in_module": "00:02.031",
+                "level": "SUCCESS",
+                "category": "Validation",
+                "message": "Page 'HomePage' loaded for Add_To_Cart.",
+                "image": null,
+                "meta": {}
+              }
+            ]
+          },
+          {
+            "type": "module",
+            "index": 1,
+            "run_id": "7e9b2411e91a5bbc",
+            "id": "d82e4b17-0004-4a9c-9e30-1b6f8c2d7e45",
+            "name": "AddToCart",
+            "result": "FAILED",
+            "duration_ms": "30455",
+            "data": {
+              "Product": "USB-C Hub"
+            },
+            "logs": [
+              {
+                "type": "test-log",
+                "module_run_id": "7e9b2411e91a5bbc",
+                "index": 0,
+                "time_in_module": "00:00.130",
+                "level": "INFO",
+                "category": "Mouse",
+                "message": "Clicking 'ProductPage.BtnAddToCart'.",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "7e9b2411e91a5bbc",
+                "index": 1,
+                "time_in_module": "00:00.982",
+                "level": "WARN",
+                "category": "Network",
+                "message": "Browser console: POST http://cart-svc-02.shop-demo.test:8080/api/cart failed: net::ERR_CONNECTION_REFUSED",
+                "image": null,
+                "meta": {}
+              },
+              {
+                "type": "test-log",
+                "module_run_id": "7e9b2411e91a5bbc",
+                "index": 2,
+                "time_in_module": "00:30.441",
+                "level": "FAILURE",
+                "category": "Timeout",
+                "message": "Timeout of 30000ms exceeded while waiting for item 'ShopDemoRepository.CartPage' to exist.",
+                "image": "images/err_cart_timeout.png",
+                "meta": {
+                  "stacktrace": {
+                    "0": "at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration timeout)",
+                    "1": "at ShopDemo.Tests.Modules.AddToCart.Ranorex.Core.Testing.ITestModule.Run() in Modules\\AddToCart.cs:line 23"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "expectations": {
+      "root_cause_type": "ENVIRONMENT",
+      "root_cause_description": "The cart service on cart-svc-02 refused connections during the run (2026-01-05 09:00 UTC), which falls inside the planned cart-service migration cutover window of 08:30-10:00 UTC described in work item 1003. The product page never navigated to the cart, so the wait timed out. The test and application code are not at fault.",
+      "evidence_list": [
+        {
+          "evidence_type": "log_message",
+          "evidence_description": "Warning: POST to cart-svc-02.shop-demo.test:8080/api/cart failed with ERR_CONNECTION_REFUSED."
+        },
+        {
+          "evidence_type": "log_message",
+          "evidence_description": "Timeout of 30000ms waiting for CartPage to exist."
+        },
+        {
+          "evidence_type": "image_observation",
+          "evidence_description": "The screenshot shows a 'Cart service unavailable' banner on the product page."
+        },
+        {
+          "evidence_type": "other",
+          "evidence_description": "Work item 1003 (Task): cart-service cutover to cart-svc-02 on 2026-01-05 08:30-10:00 UTC; service unavailable during cutover."
+        }
+      ]
+    },
+    "tags": {
+      "status": "AUDITED",
+      "difficulty": "HARD",
+      "root_cause_type": "ENVIRONMENT",
+      "report_type": "RANOREX",
+      "report_run_id": "a35c40b6975353b0",
+      "report_name": "ShopDemo_Test_20260105_090000",
+      "test_case_id": "9cec82b9-ec08-5c63-87b7-54fe8c2b14ce",
+      "test_case_run_id": "3bc5489a4188543a",
+      "test_case_name": "Add_To_Cart",
+      "app_name": "ShopDemo",
+      "app_version": "2.4.1"
+    },
+    "source": {
+      "document": {
+        "doc_uri": "mock/report/ShopDemo_Test_20260105_090000/ShopDemo_Test_20260105_090000.rxlog.data"
+      }
+    }
+  }
+]

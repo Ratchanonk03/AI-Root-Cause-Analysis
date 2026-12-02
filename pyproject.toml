@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-rca"
+version = "0.1.0"
+description = "AI-assisted root cause analysis for failed Ranorex end-to-end tests."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "python-dotenv>=1.2.2",
+    "jsonschema>=4.26.0",
+    "langchain-core>=1.4.9",
+    "langchain-openai>=1.3.5",
+    "langchain[openai,mcp]>=1.4.1",
+    "langgraph>=1.2.7",
+    "lxml>=6.1.1",
+    "pandas>=2.3.3,<3",
+    "pydantic>=2.13.4",
+    "PyYAML",
+    "frozendict>=2.4.7",
+]
+
+[project.optional-dependencies]
+# Trace investigations to a local or self-hosted MLflow server.
+tracing = ["mlflow>=3.5.1"]
+# Databricks tracing, evaluation datasets, and graph evaluation.
+databricks = [
+    "mlflow[databricks]>=3.5.1",
+    "databricks-sdk>=0.122.0",
+]
+
+[tool.setuptools]
+py-modules = ["config", "namespace"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
+    "nbstripout>=0.9.1",
+    "pytest>=9.1.1",
+    "pytest-mock>=3.15.1",
+    "pytest-xdist",
+]

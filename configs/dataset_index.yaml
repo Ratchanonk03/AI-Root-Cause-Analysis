@@ -1,0 +1,6 @@
+shop_demo:
+  name: ShopDemo
+  reports_path: mock/report
+  records_path: mock/report/dataset_records.json
+  dataset_name: catalog.schema.shop_demo
+  experiment_path: /Shared/ai_rca_project/main_workflow

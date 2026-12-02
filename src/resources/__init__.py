@@ -1,0 +1,1 @@
+"""Reusable resources for investigations."""

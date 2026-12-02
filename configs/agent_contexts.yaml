@@ -1,0 +1,13 @@
+# Mock application: data under mock/; run with scripts.run_graph_mock.
+shop_demo:
+  app_name: ShopDemo
+  organization: example-org
+  project: ShopDemo
+  version_field: Custom.TargetVersion
+  area_path: ShopDemo\Web
+  target_version: 2.4.x
+  lookup_path: mock/report
+  target_organization: example-org
+  target_project: ShopDemo
+  repo_path: ShopDemo.Tests
+  branch: main

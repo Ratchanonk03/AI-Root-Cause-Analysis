@@ -1,0 +1,3 @@
+from uuid import UUID
+
+RCA_NAMESPACE = UUID("778405f9-3e17-4d74-8b1a-d3658516f53c")

@@ -1,0 +1,25 @@
+{
+  "inputs": {"target_testcase": null},
+  "expectations": {
+    "root_cause_type": "# one of {TEST_SCRIPT_BUG, EVOLUTION, ENVIRONMENT, APPLICATION_BUG, UNSPECIFIED, UNKNOWN} #",
+    "root_cause_description": "# Provide a detailed description of the root cause here #",
+    "evidence_list": [{
+      "evidence_type": "# one of {log_message, stacktrace, metadata, file, code_snippet, file_content, image_observation, other} #",
+      "evidence_description": "# Provide a detailed description of the evidence here #"
+    }]
+  },
+  "tags": {
+    "status": "PENDING",
+    "difficulty": "# one of {EASY, MEDIUM, HARD, EDGE_CASE} #",
+    "root_cause_type": "# one of {TEST_SCRIPT_BUG, EVOLUTION, ENVIRONMENT, APPLICATION_BUG, UNSPECIFIED, UNKNOWN} #",
+    "report_type": "RANOREX",
+    "report_run_id": "",
+    "report_name": "",
+    "test_case_id": "",
+    "test_case_run_id": "",
+    "test_case_name": "",
+    "app_name": "",
+    "app_version": ""
+  },
+  "source": {"document": {"doc_uri": ""}}
+}

@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.pytest_cache
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# VsCode
+*.vscode/
+
+# Environments
+*.venv
+*.env
+
+# Folder
+*ranorex_logs
+/demos/
+.ua/
+.ruff_cache/
+.crossnote/
+/agent_workspace/
+
+
+# large files
+*.csv
+*.zip
+.eval-checkpoints/
+
+#ai
+.codex/
+*AGENTS.md

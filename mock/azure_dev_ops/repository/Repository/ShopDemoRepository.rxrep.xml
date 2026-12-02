@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simplified Ranorex object repository for the ShopDemo web shop. -->
+<repository name="ShopDemoRepository" namespace="ShopDemo.Tests">
+  <folder name="LoginPage" path="/dom[@domain='shop-demo.test' and @page='login']">
+    <item name="TxtEmail" path=".//input[#'email']" />
+    <item name="TxtPassword" path=".//input[#'password']" />
+    <item name="BtnSignIn" path=".//button[#'btn-sign-in']" />
+  </folder>
+  <folder name="AccountPage" path="/dom[@domain='shop-demo.test' and @page='account']" />
+  <folder name="ProductPage" path="/dom[@domain='shop-demo.test' and @page='product']">
+    <item name="BtnAddToCart" path=".//button[#'btn-add-to-cart']" />
+  </folder>
+  <folder name="CartPage" path="/dom[@domain='shop-demo.test' and @page='cart']" />
+  <folder name="CheckoutPage" path="/dom[@domain='shop-demo.test' and @page='checkout']">
+    <item name="LblTotal" path=".//span[#'order-total']" />
+  </folder>
+</repository>

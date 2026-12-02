@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report>
+  <activity type="root" rid="a35c40b6975353b0" rxversion="11.0.0" osversion="Windows 11 Pro (10.0.22631)" user="test-runner" screenresolution="1920x1080" timestampiso="2026-01-05T09:00:00+00:00" result="Failed" durationms="56197">
+    <activity type="test-suite" rid="1b3d4b0c097e57a0" displayName="ShopDemo_Regression" result="Failed">
+      <activity type="test-case" rid="6c4523882f33576c" displayName="Search_Product" headertext="Search_Product" testcontainername="Search_Product" testcontainerid="f346c060-e311-5abe-b67e-630c63b640dc" result="Success" durationms="3970">
+        <datarow>
+          <field name="SearchTerm">wireless mouse</field>
+        </datarow>
+        <activity type="test-module" rid="e975c7b9b3435e37" displayName="OpenBrowser" modulename="OpenBrowser" moduleid="a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10" result="Success" durationms="2140">
+          <varbindings>
+            <varbinding name="BaseUrl" value="https://shop-demo.test" />
+          </varbindings>
+          <item level="Info" category="Application" timeRelativeToTestModuleStartTime="00:00.105">Opening browser 'chrome' at 'https://shop-demo.test'.</item>
+          <item level="Success" category="Validation" timeRelativeToTestModuleStartTime="00:02.031">Page 'HomePage' loaded for Search_Product.</item>
+        </activity>
+        <activity type="test-module" rid="cdcbd4d3e62954ae" displayName="SearchProduct" modulename="SearchProduct" moduleid="e93f5c28-0005-4d1a-8b42-2c7a9d3e8f56" result="Success" durationms="1830">
+          <varbindings>
+            <varbinding name="SearchTerm" value="wireless mouse" />
+          </varbindings>
+          <item level="Info" category="Keyboard" timeRelativeToTestModuleStartTime="00:00.210">Typing 'wireless mouse' into 'HomePage.TxtSearch'.</item>
+          <item level="Success" category="Validation" timeRelativeToTestModuleStartTime="00:01.744">Found 12 results for 'wireless mouse'.</item>
+        </activity>
+      </activity>
+      <activity type="test-case" rid="8265d7532da352fa" displayName="Login_Success" headertext="Login_Success" testcontainername="Login_Success" testcontainerid="f9343f7b-f2ef-5ff3-897c-5bbafc194b0e" result="Failed" durationms="13972">
+        <datarow>
+          <field name="Email">demo.user@shop-demo.test</field>
+        </datarow>
+        <activity type="test-module" rid="5351f924a95758b3" displayName="OpenBrowser" modulename="OpenBrowser" moduleid="a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10" result="Success" durationms="2140">
+          <varbindings>
+            <varbinding name="BaseUrl" value="https://shop-demo.test" />
+          </varbindings>
+          <item level="Info" category="Application" timeRelativeToTestModuleStartTime="00:00.105">Opening browser 'chrome' at 'https://shop-demo.test'.</item>
+          <item level="Success" category="Validation" timeRelativeToTestModuleStartTime="00:02.031">Page 'HomePage' loaded for Login_Success.</item>
+        </activity>
+        <activity type="test-module" rid="69c306a379d55e67" displayName="EnterCredentials" modulename="EnterCredentials" moduleid="f1a2b3c4-0006-4e7f-9a1b-3c5d7e9f1a27" result="Success" durationms="1420">
+          <varbindings>
+            <varbinding name="Email" value="demo.user@shop-demo.test" />
+          </varbindings>
+          <item level="Info" category="Keyboard" timeRelativeToTestModuleStartTime="00:00.180">Typing 'demo.user@shop-demo.test' into 'LoginPage.TxtEmail'.</item>
+          <item level="Info" category="Keyboard" timeRelativeToTestModuleStartTime="00:00.902">Typing '********' into 'LoginPage.TxtPassword'.</item>
+        </activity>
+        <activity type="test-module" rid="b114bb1830d35441" displayName="ClickSignIn" modulename="ClickSignIn" moduleid="c41d7a90-0003-4b2e-8f61-7a2d9e0b5c34" result="Failed" durationms="10412">
+          <item level="Info" category="Mouse" timeRelativeToTestModuleStartTime="00:00.095">Clicking 'LoginPage.BtnSignIn'.</item>
+          <item level="Failure" category="Element" timeRelativeToTestModuleStartTime="00:10.398" errimg="images/err_login_button.png">Failed to find item 'ShopDemoRepository.LoginPage.BtnSignIn' within the specified timeout of 10s. RanoreXPath: /dom[@domain='shop-demo.test' and @page='login']//button[#'btn-sign-in']<metainfo loglvl="Failure" itemindex="1" stacktrace="at Ranorex.Core.Repository.RepoItemInfo.Find()&#10;at ShopDemo.Tests.Modules.ClickSignIn.Ranorex.Core.Testing.ITestModule.Run() in Modules\ClickSignIn.cs:line 20" />
+          </item>
+        </activity>
+      </activity>
+      <activity type="test-case" rid="bf74186fb4cd5f2d" displayName="Checkout_Total" headertext="Checkout_Total" testcontainername="Checkout_Total" testcontainerid="3b05eb13-88c8-5f57-ae3e-cb5396f25dc2" result="Failed" durationms="5660">
+        <datarow>
+          <field name="Product">Wireless Mouse</field>
+          <field name="UnitPrice">24.95</field>
+          <field name="Qty">2</field>
+          <field name="Shipping">10.00</field>
+        </datarow>
+        <activity type="test-module" rid="d837c5f276e851af" displayName="OpenBrowser" modulename="OpenBrowser" moduleid="a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10" result="Success" durationms="2140">
+          <varbindings>
+            <varbinding name="BaseUrl" value="https://shop-demo.test" />
+          </varbindings>
+          <item level="Info" category="Application" timeRelativeToTestModuleStartTime="00:00.105">Opening browser 'chrome' at 'https://shop-demo.test'.</item>
+          <item level="Success" category="Validation" timeRelativeToTestModuleStartTime="00:02.031">Page 'HomePage' loaded for Checkout_Total.</item>
+        </activity>
+        <activity type="test-module" rid="b8acc4ab682357b7" displayName="AddProductToOrder" modulename="AddProductToOrder" moduleid="0b1c2d3e-0007-4f8a-9b2c-4d6e8f0a2b38" result="Success" durationms="2310">
+          <varbindings>
+            <varbinding name="Product" value="Wireless Mouse" />
+            <varbinding name="Qty" value="2" />
+          </varbindings>
+          <item level="Info" category="Mouse" timeRelativeToTestModuleStartTime="00:00.240">Selecting product 'Wireless Mouse' with quantity 2.</item>
+          <item level="Success" category="Validation" timeRelativeToTestModuleStartTime="00:02.115">Checkout page shows 2 x 'Wireless Mouse' at $24.95.</item>
+        </activity>
+        <activity type="test-module" rid="fbb1a2bcdc095c40" displayName="ValidateTotal" modulename="ValidateTotal" moduleid="b7c2e0d4-0002-4c1e-9a55-3d9f0c1a7e21" result="Failed" durationms="1210">
+          <varbindings>
+            <varbinding name="UnitPrice" value="24.95" />
+            <varbinding name="Qty" value="2" />
+            <varbinding name="Shipping" value="10.00" />
+          </varbindings>
+          <item level="Info" category="Validation" timeRelativeToTestModuleStartTime="00:00.412">Reading total from 'CheckoutPage.LblTotal'.</item>
+          <item level="Failure" category="Validation" timeRelativeToTestModuleStartTime="00:01.180" errimg="images/err_checkout_total.png">Attribute 'InnerText' of element for item 'ShopDemoRepository.CheckoutPage.LblTotal' does not have the specified value (actual='$69.90', expected='$59.90').<metainfo loglvl="Failure" itemindex="1" stacktrace="at Ranorex.Validate.AttributeEqual(RepoItemInfo itemInfo, String name, Object value)&#10;at ShopDemo.Tests.Modules.ValidateTotal.Ranorex.Core.Testing.ITestModule.Run() in Modules\ValidateTotal.cs:line 41" />
+          </item>
+        </activity>
+      </activity>
+      <activity type="test-case" rid="3bc5489a4188543a" displayName="Add_To_Cart" headertext="Add_To_Cart" testcontainername="Add_To_Cart" testcontainerid="9cec82b9-ec08-5c63-87b7-54fe8c2b14ce" result="Failed" durationms="32595">
+        <datarow>
+          <field name="Product">USB-C Hub</field>
+        </datarow>
+        <activity type="test-module" rid="0bffffbe6bf25cd7" displayName="OpenBrowser" modulename="OpenBrowser" moduleid="a0f1e2d3-0001-4c5b-8a79-6e5d4c3b2a10" result="Success" durationms="2140">
+          <varbindings>
+            <varbinding name="BaseUrl" value="https://shop-demo.test" />
+          </varbindings>
+          <item level="Info" category="Application" timeRelativeToTestModuleStartTime="00:00.105">Opening browser 'chrome' at 'https://shop-demo.test'.</item>
+          <item level="Success" category="Validation" timeRelativeToTestModuleStartTime="00:02.031">Page 'HomePage' loaded for Add_To_Cart.</item>
+        </activity>
+        <activity type="test-module" rid="7e9b2411e91a5bbc" displayName="AddToCart" modulename="AddToCart" moduleid="d82e4b17-0004-4a9c-9e30-1b6f8c2d7e45" result="Failed" durationms="30455">
+          <varbindings>
+            <varbinding name="Product" value="USB-C Hub" />
+          </varbindings>
+          <item level="Info" category="Mouse" timeRelativeToTestModuleStartTime="00:00.130">Clicking 'ProductPage.BtnAddToCart'.</item>
+          <item level="Warn" category="Network" timeRelativeToTestModuleStartTime="00:00.982">Browser console: POST http://cart-svc-02.shop-demo.test:8080/api/cart failed: net::ERR_CONNECTION_REFUSED</item>
+          <item level="Failure" category="Timeout" timeRelativeToTestModuleStartTime="00:30.441" errimg="images/err_cart_timeout.png">Timeout of 30000ms exceeded while waiting for item 'ShopDemoRepository.CartPage' to exist.<metainfo loglvl="Failure" itemindex="2" stacktrace="at Ranorex.Core.Repository.RepoItemInfo.WaitForExists(Duration timeout)&#10;at ShopDemo.Tests.Modules.AddToCart.Ranorex.Core.Testing.ITestModule.Run() in Modules\AddToCart.cs:line 23" />
+          </item>
+        </activity>
+      </activity>
+    </activity>
+  </activity>
+</report>
